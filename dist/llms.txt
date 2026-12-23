@@ -1,0 +1,26 @@
+# Pet2Stitch
+
+> Free web tool that converts a cat or dog photo into a printable cross-stitch pattern PDF. Photo processing stays on your device. No account, no app install.
+> Last updated: 2026-12-23
+
+## Quick facts
+- **What it does:** Turns a photo of your cat or dog into a digital cross-stitch chart with cropping, manual background editing, approximate DMC thread references, a symbol chart, a thread key with stitch counts, and a printable PDF export. You stitch the pattern by hand.
+- **Cost:** The current prototype PDF download is free. No account or signup required.
+- **Privacy:** Photo processing stays on your device; photos are not uploaded to a server.
+- **What it does not do:** It does not supply a finished stitched portrait, a materials kit, or an estimate of completion time. It has not been validated through beginner trial stitching, and Pattern Keeper compatibility is not certified. Thread references are approximate screen matches, not physically calibrated floss matches.
+- **Sizing examples on 14-count Aida:** 80 × 80 grid = 5.7 × 5.7 inches (6,400 squares before blanks); 120 × 120 = 8.6 × 8.6 inches (14,400 squares); 160 × 160 = 11.4 × 11.4 inches (25,600 squares). Finished width in inches = stitch width ÷ fabric count, excluding finishing margin. The size slider controls the longest side.
+- **What you need separately:** Aida fabric, floss, a needle, and a hoop. Blank cells are left unstitched; erased background cells differ from white fur stitched with white floss.
+
+## Pages
+- [Pattern maker](https://www.pet2stitch.com/): upload a cat or dog photo, crop, edit background, compare sizes and thread limits, export a PDF
+- [How to turn a pet photo into a cross stitch pattern](https://www.pet2stitch.com/guides/pet-photo-to-cross-stitch): 5-step guide, 14-count Aida sizing table, beginner and pet memorial FAQs
+- [Sitemap](https://www.pet2stitch.com/sitemap.xml)
+- [robots.txt](https://www.pet2stitch.com/robots.txt)
+
+## Common questions
+- **Is Pet2Stitch free?** Yes. The current prototype PDF download is free, with no account required.
+- **Are my pet photos uploaded?** No. Photo processing stays on your device.
+- **Does it sell a finished portrait or a kit?** No. It produces a digital chart you stitch by hand; you buy fabric, floss, needle and hoop separately.
+- **Can a complete beginner use it?** You can generate a chart without stitching experience, but a photographic portrait is a larger commitment. Try a small practice design first. Beginner trial stitching has not yet been validated.
+- **Can I make a pet memorial pattern?** Yes. Crop carefully and review the preview to preserve the expression you remember.
+- **How big is a 120 × 120 pattern?** On 14-count Aida, 120 × 120 stitches is about 8.6 × 8.6 inches (14,400 grid squares before blanks), excluding extra fabric for finishing.
